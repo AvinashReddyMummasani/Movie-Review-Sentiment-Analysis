@@ -1,0 +1,8 @@
+collab note book URL : https://colab.research.google.com/drive/1OimtrQveQvhUMm50R9ND392mC1MtRcig#scrollTo=coyvsD3OFrB4
+
+How to run?
+ 1.Download directory run download IMDB dataset from Kaggle and place in directory 
+ 2.Run model_and_preprocessing.py by python model_and_preprocessing.py in root dir
+ 3.Then run streamlit run app.py in root dir
+ 4.Enter Review in interface and run 
+
